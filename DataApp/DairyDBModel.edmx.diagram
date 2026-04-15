@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="87b9d68df38b43daa2181c7bea5640cc" Name="Diagram1">
+        <EntityTypeShape EntityType="dairyModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.Order" Width="1.5" PointX="3" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.ProductionProduct" Width="1.5" PointX="5.25" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.Production" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.ProductMaterial" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.Role" Width="1.5" PointX="7.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.SalesmenBuyer" Width="1.5" PointX="0.75" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.Specification" Width="1.5" PointX="5.25" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.UnitOfMeasure" Width="1.5" PointX="0.75" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.User" Width="1.5" PointX="10" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="dairyModel.UserStatus" Width="1.5" PointX="7.75" PointY="5.625" IsExpanded="true" />
+        <AssociationConnector Association="dairyModel.FK__OrderProd__Order__5EBF139D" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__OrderProd__Produ__5DCAEF64" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Orders__BuyerID__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Productio__Produ__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Productio__Produ__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__ProductMa__UnitO__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Specifica__Mater__5AEE82B9" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Specifica__Produ__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Users__UserRole__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="dairyModel.FK__Users__UserStatu__66603565" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
